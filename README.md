@@ -17,6 +17,14 @@
   <a href="https://github.com/shibayan/appservice-acmebot/discussions" rel="nofollow"><img src="https://badgen.net/badge/discussions/welcome/ff7733" alt="Discussions" style="max-width: 100%;"></a>
 </p>
 
+> [!IMPORTANT]
+> For new deployments, use [Acmebot for Microsoft Azure](https://acmebot.dev/). It stores certificates in Azure Key Vault, so you can use them with App Service, Application Gateway, Front Door, and other Azure services.
+>
+> - [Get started with Acmebot](https://acmebot.dev/guide/getting-started)
+> - [Use Acmebot certificates with App Service](https://acmebot.dev/guide/service-integration#app-service)
+>
+> This repository remains available for existing App Service Acmebot deployments.
+
 ## Motivation
 
 We have started to address the following requirements:
